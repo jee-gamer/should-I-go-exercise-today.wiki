@@ -66,7 +66,7 @@ Endpoint | Method | Description
 <p>✅ Test coverage for all endpoints and common use cases</p>
 </li>
 </ul>
-<p>📄 See: <a href="https://chatgpt.com/c/Test-Plan">Test Plan</a> for full details.</p>
+<p>📄 See: <a href="./Test-Plan">Test Plan</a> for full details.</p>
 <hr>
 <h2>📌 Status</h2>
 <blockquote>
