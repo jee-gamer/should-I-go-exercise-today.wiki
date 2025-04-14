@@ -78,13 +78,10 @@ Endpoint | Method | Description
 <h2>📚 Pages in This Wiki</h2>
 <ul>
 <li>
-<p><a href="https://chatgpt.com/c/Test-Plan">Test Plan</a></p>
+<p><a href="./Test-Plan">Test Plan</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/API-Reference">API Reference</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/Deployment-Guide">Deployment Guide</a></p>
+<p><a href="./API-Reference">API Reference</a></p>
 </li>
 </ul>
 <hr>
