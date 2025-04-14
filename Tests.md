@@ -51,5 +51,46 @@ Actual Result | The page displays a suggestion for the current time
 Expected Result | The page displays a suggestion for the current time
 Detected Build Version | Beta
 
+#### **Test Case 2: User clicks on a time interval button with location enabled**
 
-<hr>
+| Field | Description |
+|-------|-------------|
+| **ID** | 2 |
+| **Summary** | Click on "Afternoon" button |
+| **Steps to Replicate** | 1. Go to the home page  <br>2. Click on “Afternoon” button |
+| **Actual Result** | The page displays a suggestion for the afternoon time |
+| **Expected Result** | The page displays a suggestion for the afternoon time |
+| **Detected Build Version** | Beta |
+
+---
+
+### 🌐 Use APIs
+
+#### **Test Case 3: User requests `/suggestion` with latitude and longitude**
+
+| Field | Description |
+|-------|-------------|
+| **ID** | 3 |
+| **Summary** | Request `/suggestion` |
+| **Steps to Replicate** | 1. Call `localhost/suggestion` with the following JSON body: <br>```json<br>{ "lat": 10.3212, "Lon": 13.1323 }<br>``` |
+| **Actual Result** | ```json<br>{ "suggestion": "YES", "Description": "The weather is great today." }<br>``` |
+| **Expected Result** | ```json<br>{ "suggestion": "YES", "Description": "The weather is great today." }<br>``` |
+| **Detected Build Version** | Beta |
+
+---
+
+#### **Test Case 4: User requests `/people-at` with a time interval name**
+
+| Field | Description |
+|-------|-------------|
+| **ID** | 4 |
+| **Summary** | Request `/people-at` |
+| **Steps to Replicate** | 1. Call `localhost/people-at` with the following JSON body: <br>```json<br>{ "time": "Dawn" }<br>``` |
+| **Actual Result** | `3` |
+| **Expected Result** | `3` |
+| **Detected Build Version** | Beta |
+
+---
+
+
+
