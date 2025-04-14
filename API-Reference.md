@@ -37,6 +37,13 @@ People prediction now | /people-now | Predicts the number of people expected rig
 Average people at [time] | /average-people | Returns the average number of people at KU basketball court during a time interval.
 Max people at [time] | /max-people | Returns the maximum number of people ever seen at KU court during a time interval.
 Min people at [time] | /min-people | Returns the minimum number of people seen at KU court during a time interval.
-
-
 <hr>
+
+<h2>🧾 Request Parameters</h2>
+
+| **Parameter** | **Required For**         | **Description**                                                                 |
+|---------------|--------------------------|---------------------------------------------------------------------------------|
+| `time`        | All time-based endpoints | One of the predefined time intervals (e.g., `"Dawn"`).                          |
+| `lat`         | `/suggestion`            | Latitude of the location.                                                      |
+| `lon`         | `/suggestion`            | Longitude of the location.                                                     |
+| `percent`     | `/people-*` (optional)   | Set to `true` to return number of people as a **percentage** of the max.       |
