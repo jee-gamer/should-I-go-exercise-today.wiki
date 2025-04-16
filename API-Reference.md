@@ -37,6 +37,7 @@ People prediction now | /people-now | Predicts the number of people expected rig
 Average people at [time] | /average-people | Returns the average number of people at KU basketball court during a time interval.
 Max people at [time] | /max-people | Returns the maximum number of people ever seen at KU court during a time interval.
 Min people at [time] | /min-people | Returns the minimum number of people seen at KU court during a time interval.
+Heatstroke risk at [time] | /heatstroke-risk | Return heatstroke risk of the provided location at the provided time.
 <hr>
 
 <h2>🧾 Request Parameters</h2>
