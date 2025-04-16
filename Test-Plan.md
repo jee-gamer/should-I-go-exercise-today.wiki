@@ -23,7 +23,7 @@
 <p>Use <strong>Selenium</strong> to mimic user interaction with the web application.</p>
 </li>
 <li>
-<p>Use <strong><code inline="">requests</code></strong> library to test the APIs.</p>
+<p>Use <strong><code>requests</code></strong> library to test the APIs.</p>
 </li>
 </ul>
 <hr>
@@ -45,8 +45,7 @@ Field | Description
 -- | --
 ID | 1
 Summary | Goes into the home page
-Steps to Replicate | 1. Go to the home page
-  | 2. Ensure location is enabled
+Steps to Replicate | 1. Go to the home page <br> 2. Ensure location is enabled
 Actual Result | The page displays a suggestion for the current time
 Expected Result | The page displays a suggestion for the current time
 Detected Build Version | Beta
@@ -72,9 +71,9 @@ Detected Build Version | Beta
 |-------|-------------|
 | **ID** | 3 |
 | **Summary** | Request `/suggestion` |
-| **Steps to Replicate** | 1. Call `localhost/suggestion` with the following JSON body: <br>```json<br>{ "lat": 10.3212, "Lon": 13.1323 }<br>``` |
-| **Actual Result** | ```json<br>{ "suggestion": "YES", "Description": "The weather is great today." }<br>``` |
-| **Expected Result** | ```json<br>{ "suggestion": "YES", "Description": "The weather is great today." }<br>``` |
+| **Steps to Replicate** | 1. Call `localhost/suggestion` with the following JSON body: <br> `{ "lat": 10.3212, "Lon": 13.1323 }` |
+| **Actual Result** | `{ "suggestion": "YES", "Description": "The weather is great today." }` |
+| **Expected Result** | `{ "suggestion": "YES", "Description": "The weather is great today." }` |
 | **Detected Build Version** | Beta |
 
 ---
@@ -85,12 +84,7 @@ Detected Build Version | Beta
 |-------|-------------|
 | **ID** | 4 |
 | **Summary** | Request `/people-at` |
-| **Steps to Replicate** | 1. Call `localhost/people-at` with the following JSON body: <br>```json<br>{ "time": "Dawn" }<br>``` |
+| **Steps to Replicate** | 1. Call `localhost/people-at` with the following JSON body: <br> `{ "time": "Dawn" }` |
 | **Actual Result** | `3` |
 | **Expected Result** | `3` |
 | **Detected Build Version** | Beta |
-
----
-
-
-
