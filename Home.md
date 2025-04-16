@@ -45,11 +45,11 @@ Get a number representing the current environmental risk for heat-related illnes
 
 Endpoint | Method | Description
 -- | -- | --
-/suggestion | POST | Returns a text-based suggestion based on location and weather
-/people-at | POST | Returns the percentage of people exercising at a given time interval
+/suggestion | GET | Returns a text-based suggestion based on location and weather
+/people-at | GET | Returns the percentage of people exercising at a given time interval
 /stats | GET | Returns max, min, and average exercise counts during the day
-/predict-people | POST | Predicts exercise participation for a given time interval
-/heatstroke-risk | POST | Returns a numeric value indicating the risk of heatstroke at a location
+/predict-people | GET | Predicts exercise participation for a given time interval
+/heatstroke-risk | GET | Returns a numeric value indicating the risk of heatstroke at a location
 
 
 <hr>
