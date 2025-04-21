@@ -31,15 +31,37 @@ This page describes the available endpoints, parameters, and expected usage.</p>
 Note: all of the return value are json.
 <br><br>
 
-API | Path | Description
--- | -- | --
-Suggestion at [time] | /suggestion | Returns whether you should go exercise at a specific time interval. JSON: { suggestion, description }
-People prediction at [time] | /people-at | Predicts the number of people expected at the basketball court at a given time.
-People prediction now | /people-now | Predicts the number of people expected right now, based on weather and location.
-Average people at [time] | /average-people | Returns the average number of people at KU basketball court during a time interval.
-Max people at [time] | /max-people | Returns the maximum number of people ever seen at KU court during a time interval.
-Min people at [time] | /min-people | Returns the minimum number of people seen at KU court during a time interval.
-Heatstroke risk at [time] | /heatstroke-risk | Return heatstroke risk of the provided location at the provided time.
+| API | Path | Description | Return Value |
+|-----|------|-------------|--------------|
+| Suggestion at [time] | /suggestion | Returns whether you should go exercise at a specific time interval. | <pre>{<br>  "suggestion": "No",<br>  "desc1": "It's too hot outside, you will get dehydrated easily.",<br>  "desc2": "Being outside in such heat can increase the risk of heat exhaustion <br> or dehydration, especially during midday hours.",<br>  "remark": "veryHot",<br>  "weather": { weather data }<br>}</pre> |
+People prediction at [time] | /people-at | Predicts the number of people expected at the basketball court at a given time. | { "prediction": 12, "percentage": 40 }
+People prediction now | /people-now | Predicts the number of people expected right now, based on weather and location. | { "prediction": 18, "percentage": 60 }
+Average people at [time] | /average-people | Returns the average number of people at KU basketball court during a time interval. | { "people": 10 }
+Max people at [time] | /max-people | Returns the maximum number of people ever seen at KU court during a time interval. | { "people": 24 }
+Min people at [time] | /min-people | Returns the minimum number of people seen at KU court during a time interval. | { "people": 2 }
+Heatstroke risk at [time] | /heatstroke-risk | Returns heatstroke risk of the provided location at the provided time. | { "heat_index": 39.2, "level": "Caution", "desc": "Possible fatigue with prolonged exposure." }
+
+<h3>Weather data</h3>
+<pre>
+weather: {
+  temperature: {
+    value: number,
+    desc: string
+  },
+  humidity: {
+    value: number,
+    desc: string
+  },
+  pm2_5: {
+    value: number,
+    desc: string
+  },
+  people: {
+    value: number,
+    desc: string
+  }
+}
+</pre>
 <hr>
 
 <h2>🧾 Request Parameters</h2>
