@@ -28,6 +28,8 @@ This page describes the available endpoints, parameters, and expected usage.</p>
 </ul>
 <hr>
 <h2>📘 API Endpoints</h2>
+Note: all of the return value are json.
+<br><br>
 
 API | Path | Description
 -- | -- | --
