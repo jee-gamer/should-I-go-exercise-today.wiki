@@ -33,7 +33,7 @@ Note: all of the return value are json.
 
 | API | Path | Description | Return Value |
 |-----|------|-------------|--------------|
-| Suggestion at [time] | /suggestion | Returns whether you should go exercise at a specific time interval. | <pre>{<br>  "suggestion": "No",<br>  "desc1": "It's too hot outside, you will get dehydrated easily.",<br>  "desc2": "Being outside in such heat can increase the risk of heat exhaustion <br> or dehydration, especially during midday hours.",<br>  "remark": "veryHot",<br>  "weather": { weather data }<br>}</pre> |
+| Suggestion at [time] | /suggestion | Returns whether you should go exercise at a specific time interval. | <pre>{<br>  "suggestion": "No",<br>  "desc1": "It's too hot...",<br>  "desc2": "Being outside in such heat...",<br>  "remark": "veryHot",<br>  "weather": { weather data }<br>}</pre> |
 People prediction at [time] | /people-at | Predicts the number of people expected at the basketball court at a given time. | { "prediction": 12, "percentage": 40 }
 People prediction now | /people-now | Predicts the number of people expected right now, based on weather and location. | { "prediction": 18, "percentage": 60 }
 Average people at [time] | /average-people | Returns the average number of people at KU basketball court during a time interval. | { "people": 10 }
