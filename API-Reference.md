@@ -31,7 +31,7 @@ This page describes the available endpoints, parameters, and expected usage.</p>
 Note: all of the return value are json.
 <br><br>
 
-| API | Path | Description | Return Value |
+| API | Path | Description | Return Value (example) |
 |-----|------|-------------|--------------|
 | Suggestion at [time] | /suggestion | Returns whether you should go exercise at a specific time interval. | <pre>{<br>  "suggestion": "No",<br>  "desc1": "It's too hot...",<br>  "desc2": "Being outside in such heat...",<br>  "remark": "veryHot",<br>  "weather": { weather data }<br>}</pre> |
 People prediction at [time] | /people-at | Predicts the number of people expected at the basketball court at a given time. | { "prediction": 12, "percentage": 40 }
