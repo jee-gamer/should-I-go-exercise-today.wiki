@@ -35,7 +35,7 @@ Note: all of the return value are json.
 |-----|------|-------------|--------------|
 | Suggestion at [time] | /suggestion | Returns whether you should go exercise at a specific time interval. | <pre>{<br>  "suggestion": "No",<br>  "desc1": "It's too hot...",<br>  "desc2": "Being outside in such heat...",<br>  "remark": "veryHot",<br>  "weather": { weather data }<br>}</pre> |
 People prediction at [time] | /people-at | Predicts the number of people expected at the basketball court at a given time. | { "prediction": 12, "percentage": 40 }
-People prediction now | /people-now | Predicts the number of people expected right now, based on weather and location. | { "prediction": 18, "percentage": 60 }
+People prediction now | /people-now | Predicts the number of people expected right now, based on weather and location. (Will return 0 for both value if the current time is outside the prediction range | { "prediction": 18, "percentage": 60 }
 Average people at [time] | /average-people | Returns the average number of people at KU basketball court during a time interval. | { "people": 10 }
 Max people at [time] | /max-people | Returns the maximum number of people ever seen at KU court during a time interval. | { "people": 24 }
 Min people at [time] | /min-people | Returns the minimum number of people seen at KU court during a time interval. | { "people": 2 }
