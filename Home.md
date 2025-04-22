@@ -23,7 +23,7 @@
 <p>✅ <strong>Personalized Suggestions</strong><br>
 Get a simple yes/no recommendation like:</p>
 <blockquote>
-<p><em>“You should go! The weather is perfect today.”</em></p>
+<p><em>“Yes. The weather is perfect today.”</em></p>
 </blockquote>
 </li>
 <li>
@@ -36,7 +36,7 @@ Estimate how many people will exercise at future time intervals (or right now) u
 </li>
 <li>
 <p>🧠 <strong>Heatstroke Risk Score</strong><br>
-Get a number representing the current environmental risk for heat-related illness.</p>
+Get data representing the current environmental risk for heat-related illness.</p>
 </li>
 </ul>
 <hr>
