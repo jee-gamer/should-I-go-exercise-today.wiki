@@ -47,10 +47,9 @@ Endpoint | Method | Description
 -- | -- | --
 /suggestion | GET | Returns a text-based suggestion based on location and weather
 /people-at | GET | Returns the percentage of people exercising at a given time interval
-/stats | GET | Returns max, min, and average exercise counts during the day
-/predict-people | GET | Predicts exercise participation for a given time interval
 /heatstroke-risk | GET | Returns a numeric value indicating the risk of heatstroke at a location
 
+view more at <p><a href="./API-Reference">API Reference</a></p>
 
 <hr>
 <h2>🧪 Testing</h2>
